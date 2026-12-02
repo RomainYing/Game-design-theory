@@ -38,10 +38,11 @@ space.md feel.md pacing.md social.md access.md
 market.md design.md preview-qa.md
 ship-pipeline.md ship-cocos.md assets.md
 github-refs.md evolve.md studio.md
+accounts/itch.md   仅本机 itch 账号的内容补丁，不是公理
 tools/look_audit.py
 ```
 
-`studio.md` 是东禹工作室的本地习惯，fork 时可整页替换。
+`studio.md` 是东禹工作室的本地习惯，fork 时可整页替换。`accounts/` 同样可整夹删除，删了不影响理论树。
 
 ## 许可
 

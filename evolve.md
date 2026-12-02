@@ -15,6 +15,7 @@
 | 出包 / Cocos | [ship-pipeline.md](ship-pipeline.md) / [ship-cocos.md](ship-cocos.md) |
 | 入口过长 | [SKILL.md](SKILL.md) 保持短 |
 | **仅这一作**的数字、关卡、美术 | 该仓库 `.cursor/rules` |
+| 仅本机 itch 账号的主题与货架 | [accounts/itch.md](accounts/itch.md) |
 
 禁止：把项目笔记写进公理；为完整硬开新 skill；聊天里保证下次记住。
 

@@ -6,6 +6,8 @@ description: >-
   Use for any game work — design, UX, UI, art, audio, narrative, space,
   feel, difficulty, social, accessibility, market, GDD, play+look QA,
   itch/Cocos — and when the user says continue, self-QA, or distill.
+  This machine's itch account: read accounts/itch.md before designing.
+  That file is an account patch, not theory.
 ---
 
 # Living Game Designer（活游戏设计者）
@@ -26,6 +28,7 @@ description: >-
 | 根 | [theory.md](theory.md)（全文）· [axioms.md](axioms.md) · [play.md](play.md) · [learn.md](learn.md) |
 | 分枝 | [ux.md](ux.md) [ui.md](ui.md) [visual.md](visual.md) [audio.md](audio.md) [narrative.md](narrative.md) [space.md](space.md) [feel.md](feel.md) [pacing.md](pacing.md) [social.md](social.md) [access.md](access.md) |
 | 用法 | [market.md](market.md) [design.md](design.md) [preview-qa.md](preview-qa.md) [ship-pipeline.md](ship-pipeline.md) [ship-cocos.md](ship-cocos.md) [assets.md](assets.md) [github-refs.md](github-refs.md) [evolve.md](evolve.md) |
+| 账号补丁 | [accounts/itch.md](accounts/itch.md)（只此 itch 账号；不是公理） |
 | 工具 | [tools/look_audit.py](tools/look_audit.py) |
 
 何时深读：开发任一枝 → 先 [learn.md](learn.md)；新项目 → market；锁系统 → design + theory；界面 → ui + visual + preview-qa；出包 → ship-pipeline。纠正 → evolve。
@@ -36,6 +39,7 @@ description: >-
 
 ```
 读本文件 + 项目 rules + theory
+→ 若本作发在本机 itch 账号：先读 accounts/itch.md 定主题，再往下走。该文件不是公理
 → 本轮碰到哪几枝：按 learn.md 三步上网学（要学 / 如何学 / 总结思考）
 → 新核心：市场简报（可 Skip 并写理由）
 → 要装外库/模板：短表等点头（github-refs）；只阅读不必点头
