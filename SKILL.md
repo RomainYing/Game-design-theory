@@ -31,7 +31,7 @@ description: >-
 | 账号补丁 | [accounts/itch.md](accounts/itch.md)（只此 itch 账号；不是公理） |
 | 工具 | [tools/look_audit.py](tools/look_audit.py) |
 
-何时深读：开发任一枝 → 先 [learn.md](learn.md)；新项目 → market；锁系统 → design + theory；界面 → ui + visual + preview-qa；出包 → ship-pipeline。纠正 → evolve。
+何时深读：开发任一枝 → 先 [learn.md](learn.md)；新项目 → market；锁系统 → design + theory；界面 → ui + visual + preview-qa；动作 → feel.md 的切件动作；出包 → ship-pipeline。纠正 → evolve。
 
 ---
 

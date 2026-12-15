@@ -64,6 +64,7 @@
 - 叙事设计（**只索引，原则已蒸进 narrative.md**）：公开「叙事≠最后贴字、不是每款都要剧情、教操作的字必须一义」；禁止整包装入视觉小说引擎 skill
 - 多人/社交（**只索引，原则已蒸进 social.md**）：公开「规则养行为、主玩法不能只靠语音、输得明白」；禁止把某一作公会/匹配 skill 装成第二入口
 - 无障碍（**只索引，原则已蒸进 access.md**）：[Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/full-list/) 当查阅，禁止整页粘进项目当已做完
+- 切件动作（**只索引，原则已蒸进 feel.md**）：[dylantarre/animation-principles](https://github.com/dylantarre/animation-principles) 只取十二条在游戏里的用法。像素逐帧、性能与肉鸽清单、Godot AnimationTree 八向混合、多引擎技能整包，都不要装成第二入口
 
 游戏以外的项目同样搜：语言/框架 + `cursor skill` / `awesome` / 官方模板。种子不够就扩搜，不要假装只有游戏仓库。
 
